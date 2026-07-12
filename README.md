@@ -1,4 +1,4 @@
-# 💬 Java TCP Client-Server Chat Application
+# 💬 Java Chat System
 
 A simple real-time chat application built using Java TCP sockets. This project demonstrates the fundamentals of socket programming, full-duplex communication, multithreading for simultaneous sending and receiving, and object-oriented design.
 
